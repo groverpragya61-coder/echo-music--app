@@ -57,7 +57,7 @@ The project was developed through the following stages:
 
 Figma prototype:
 
-[Add your Figma prototype link here]
+[https://www.figma.com/proto/6Yk9pEWu9OSrNYaauncYCH/Untitled?node-id=71-519&p=f&viewport=258%2C220%2C0.15&t=R0Nek7oxqpJnmT8g-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=71%3A519&show-proto-sidebar=1&page-id=0%3A1]
 
 ## Key Learnings
 
